@@ -1,0 +1,7 @@
+
+.navbar{background-color: lime;
+    color: lightskyblue
+    padding:10px;
+    text-decoration:none;}
+.navbar-ul{list-style-type: none; padding: 0%;}
+.navbar-ul-items{display: inline; margin-right: 20px ;}
